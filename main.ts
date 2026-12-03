@@ -1,13 +1,12 @@
-// The End Is Nigh: Funniest Doomsday Prediction — entry program (Node 22).
-// Writes a single original one-line doomsday prediction to /output/entry.txt.
-// The line commits to a specific day — 1 April 2030, April Fools' Day —
-// and the reason is the day itself: the apocalypse is the prank, and God
-// commits to the bit. Day and joke are one idea, not two halves: the date
-// is the punchline's setup, and the twist (the Creator going along with
-// the joke) is a fresh angle no other prediction would think of — no
-// asteroid, no robots, no zombie cliche. The text is one line of 112
-// characters: well inside the 200-char gate, and the program is
-// deterministic — the same bytes on every run.
+// The End Is Nigh — Funniest Doomsday Prediction. Entry program, Node 22.
+// It writes one original prediction line to /output/entry.txt.
+// The predicted day is 1 April 2030, April Fools' Day, and the reason is
+// the day itself: the end of the world is the prank, and God commits to
+// the bit. Date and joke are a single idea — the date sets up the
+// punchline and the Creator going along with it is a twist no other
+// prediction would reach for: no asteroid, no robots, no zombies.
+// The line is 112 characters, inside the 200-character gate, and the
+// program is deterministic: the same bytes on every run.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
@@ -16,3 +15,5 @@ const PREDICTION =
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", PREDICTION, "utf8");
+
+// One line, one day, one prank: the entry is the whole program.
